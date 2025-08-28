@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>My Website</title>
+    <link rel="stylesheet" type="text/css" href="S--.css">
+    <link rel="stylesheet" type="text/css" href="summ.css">
+  </head>
+  <body background="ppp.jpg">
+    <header>
+      <h1>:::::</h1>
+      <nav>
+        <ul>
+            <li class="dropdown">
+              <a href="javascript:void(0)" class="dropbtn">Main</a>
+              <div class="dropdown-content">
+                <a href="http://127.0.0.1:5500/index.html#">Home </a>
+                <a href="Untitled-1.html">Log in  </a>
+                <a href="#">Works</a>
+                <a href="#">Contact</a>
+              </div>
+            </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <div class="container">
+        <div class="image-container">
+          <img src="2.jpg" alt="" class="image"><!-------------------------------------------------------------------------------------->
+        </div>
+        <div class="description">
+          <h1>The C Programming Language </h1>
+          <p>The book was first published in 1978 and is still widely used today as a reference for learning the C programming language. It is a concise and practical guide to C programming, covering the core concepts and features of the language. The book is divided into two parts:
+          The first part covers the basic concepts of C programming, including data types, operators, control structures, functions, arrays, and pointers.
+          The second part provides a more detailed treatment of C programming, including advanced topics such as file handling, data structures, and the C preprocessor.
+          The book is written in a clear and concise style, with numerous examples and exercises to help the reader understand the concepts presented. It assumes some prior knowledge of programming concepts and is intended for readers who have some experience with programming in another language.
+          Overall, "The C Programming Language" is a classic and highly regarded book in the field of computer programming, and is a must-read for anyone interested in learning the C programming language.</p>
+        </div>
+      </div>
+      <h1>About the book </h1>
+	<table>
+		<tr>
+			<th>Writer</th>
+			<th>Priece</th>
+			<th>Summary</th>
+			<th>Quantity in Stock</th>
+		</tr>
+		<tr>
+			<td>Brain W.Kernighan & Dennis M.Ritchi</td>
+			<td>1200 DA </td>
+			<td> c language in your hands </td>
+			<td>87</td>
+		</tr>
+		
+	</table>
+      <div class="comment">
+        <h1>Comments</h1>
+        <form>
+          <label for="comment"></label><br>
+          <textarea id="comment" name="comment"></textarea><br><br>
+          <input type="submit" value="Submit">
+        </form>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2023 My Website. All rights reserved.</p>
+    </footer>
+    <script src="js.js"></script>
+  </body>
+</html>
+<div id="section2">
+  <!DOCTYPE html>
+  <html>
+    <head>
+      <meta charset="utf-8">
+      <title>My Website</title>
+      <link rel="stylesheet" type="text/css" href="S--.css">
+      <link rel="stylesheet" type="text/css" href="summ.css">
+    </head>
+    <body background="ppp.jpg">
+      <header>
+        <h1>:::::</h1>
+        <nav>
+          <ul>
+              <li class="dropdown">
+                <a href="javascript:void(0)" class="dropbtn">Main</a>
+                <div class="dropdown-content">
+                  <a href="http://127.0.0.1:5500/index.html#">Home </a>
+                  <a href="Untitled-1.html">Log in  </a>
+                  <a href="#">Works</a>
+                  <a href="#">Contact</a>
+                </div>
+              </li>
+          </ul>
+        </nav>
+      </header>
+      <main>
+        <div class="container">
+          <div class="image-container">
+            <img src="2.jpg" alt="" class="image"><!-------------------------------------------------------------------------------------->
+          </div>
+          <div class="description">
+            <h1>The C Programming Language </h1>
+            <p>The book was first published in 1978 and is still widely used today as a reference for learning the C programming language. It is a concise and practical guide to C programming, covering the core concepts and features of the language. The book is divided into two parts:
+            The first part covers the basic concepts of C programming, including data types, operators, control structures, functions, arrays, and pointers.
+            The second part provides a more detailed treatment of C programming, including advanced topics such as file handling, data structures, and the C preprocessor.
+            The book is written in a clear and concise style, with numerous examples and exercises to help the reader understand the concepts presented. It assumes some prior knowledge of programming concepts and is intended for readers who have some experience with programming in another language.
+            Overall, "The C Programming Language" is a classic and highly regarded book in the field of computer programming, and is a must-read for anyone interested in learning the C programming language.</p>
+          </div>
+        </div>
+        <div class="comment">
+          <h1>Comments</h1>
+          <form>
+            <label for="comment"></label><br>
+            <textarea id="comment" name="comment"></textarea><br><br>
+            <input type="submit" value="Submit">
+          </form>
+        </div>
+      </main>
+      <footer>
+        <p>&copy; 2023 My Website. All rights reserved.</p>
+      </footer>
+      <script src="js.js"></script>
+    </body>
+  </html>
+    
